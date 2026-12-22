@@ -1,0 +1,6 @@
+{
+  "name": "StudyDesk",
+  "description": "A bilingual, mobile-friendly AI study assistant for students to manage courses, weekly timetables, assignments, English and Urdu notes, PDF exports, and AI study help.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
